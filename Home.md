@@ -1,1 +1,3 @@
 The FDA model is a tool to combine a series of relationships to ultimately compute a damage frequency curve and integrate it for an estimate of expected annual damages. This process is repeated in a Monte Carlo where each relationship in the computational sequence is sampled to produce an estimate iteratively until convergence criteria is met.
+
+The core functionality of this tool is to combine relationships represented by a dependent and an independent variable, where the dependent variable can be expressed with uncertainty, and then ultimately integrated. This is facilitated by two primary objects, paireddata.PairedData and paireddata.UncertainPairedData.
