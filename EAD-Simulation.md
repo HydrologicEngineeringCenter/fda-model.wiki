@@ -3,7 +3,7 @@ A [simulation](https://github.com/HenryGeorgist/fda-model/blob/main/ead/simulati
 These curves are combined with the required relationships of Stage Damage to ultimately produce a Damage Frequency Relationship. The Damage Frequency relationship is then integrated.
 
 ## Flow Frequency
-A statement of the range of annual maximum series flows across the range of natural variability. For more detail see the page dedicated to Flow Frequency.
+A statement of the range of annual maximum series flows across the range of natural variability. For more detail see the page dedicated to [Flow Frequency](https://github.com/HenryGeorgist/fda-model/wiki/Flow-Freqeuncy).
 
 ## Stage Frequency
 An optional relationship, if Flow Frequency is not provided, that describes the range of annual maximum series stage across the range of natural variability.
