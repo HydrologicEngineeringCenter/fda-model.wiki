@@ -1,0 +1,1 @@
+The FDA model is a tool to combine a series of relationships to ultimately compute a damage frequency curve and integrate it for an estimate of expected annual damages. This process is repeated in a Monte Carlo where each relationship in the computational sequence is sampled to produce an estimate iteratively until convergence criteria is met.
