@@ -17,4 +17,4 @@ Composing two functions is a way to combine two curves together. In composition,
 This is a simple operation where the independent variable of two relationships is shared across some of the domain of the relationships, and their dependent variables are combined through multiplication. This is how levee fragility curves reduce damage across some portion of the frequency range.
 
 ## Integration
-The area under the damage frequency curve represents an estimate of EAD. Integrating the damage frequency curve is accomplished using trapezoidal Riemann sums.
+The area under the damage frequency curve represents an estimate of EAD. Integrating the damage frequency curve is accomplished using trapezoidal Riemann sums. For more information on this method of integration, see: https://en.wikipedia.org/wiki/Trapezoidal_rule
