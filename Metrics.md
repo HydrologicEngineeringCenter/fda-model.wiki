@@ -4,7 +4,7 @@ Metrics contains the logic that is used to store the output from an impact area 
 A fda-statistics histogram is used to store the expected annual damage (EAD) realizations for an impact area scenario compute. 
 
 ## Project Performance 
- Project performance consists of annual exceedance probability, long-term exceedance probability, and conditional non-exceedance probability (assurance). 
+ Project performance consists of annual exceedance probability, long-term exceedance probability, and conditional non-exceedance probability (assurance) for an impact area scenario compute. 
 A project performance object stores a histogram of annual exceedance probabilities, and a histogram of stages.
  
 Annual exceedance probability is computed as the realization of the probability of exceedance of the threshold stage on the sampled stage-frequency function. The histogram of annual exceedance probabilities can be used to compute the mean and median annual exceedance probabilities and the assurance of an annual exceedance probability. 
