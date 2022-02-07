@@ -21,6 +21,6 @@ An interior Exterior relationship is an optional relationship to show how the in
 A levee fragility curve is an optional relationship that describes the performance of a levee. It is probability-probability, representing probability of loading, and probability of poor performance (water getting to the damageable area). This relationship allows the performance to be expressed with uncertainty and is multiplied against the resulting damages of the damage frequency relationship to reduce the damages by 1-probability of poor performance in the probability range of the levee's performance. 
 
 ## Stage Damage
-The stage damage relationship describes the damage for a given stage, and damage can be expressed with uncertainty.
+The stage damage relationship describes the damage for a given stage, and damage can be expressed with uncertainty. There may be many stage damage relationships per simulation, each specified by a "damage category". All damage categories in a given simulation are summed into a total damage category. The total damage category is used for convergence testing on EAD.
 
 
