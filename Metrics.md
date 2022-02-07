@@ -1,9 +1,9 @@
 Metrics contains the logic that is used to store the output from an impact area scenario compute - damage and project performance. Project performance is calculated for the default threshold and any additional thresholds. 
 
-##Damage
+## Damage
 A fda-statistics histogram is used to store the expected annual damage (EAD) realizations for an impact area scenario compute. 
 
-##Project Performance 
+## Project Performance 
  Project performance consists of annual exceedance probability, long-term exceedance probability, and conditional non-exceedance probability (assurance). 
 A project performance object stores a histogram of annual exceedance probabilities, and a histogram of stages.
  
@@ -12,3 +12,6 @@ Annual exceedance probability is computed as the realization of the probability 
 Conditional non-exceedance probability is calculated for each of the standard recurrence intervals (.9, .98, .99, .996, .998) based on a histogram of stages realized at each recurrence interval for each iteration of the compute. The CDF of the threshold stage for each histogram are the estimates of the conditional non-exceedance probability. 
 
 Long-term exceedance probability uses the mean annual exceedance probability and a defined number of years _N_ to describe the probability of the threshold being exceeded at least once in _N_ years: 1-(1-AEP)^N. 
+
+##Thresholds 
+A threshold is the value for which project performance is calculated. There are three threshold types: exterior stage, interior stage, and damage. The default threshold is the interior stage at which a user defined percent of the damage occurs at the user defined recurrence interval. The default threshold default values are 5% of the 1% AEP event.  
