@@ -13,5 +13,5 @@ Conditional non-exceedance probability is calculated for each of the standard re
 
 Long-term exceedance probability uses the mean annual exceedance probability and a defined number of years _N_ to describe the probability of the threshold being exceeded at least once in _N_ years: 1-(1-AEP)^N. 
 
-##Thresholds 
+## Thresholds 
 A threshold is the value for which project performance is calculated. There are three threshold types: exterior stage, interior stage, and damage. The default threshold is the interior stage at which a user defined percent of the damage occurs at the user defined recurrence interval. The default threshold default values are 5% of the 1% AEP event.  
