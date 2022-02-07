@@ -6,5 +6,5 @@ In both cases, the knowledge uncertainty around the flow frequency relationship 
 ## Log Pearson III
 We use the log base 10 of the shifted gamma distribution to model the Log Pearson III distribution. Validated to the R Stats package provided by USGS.
 
-## Empirical Distribution
+## Graphical Distribution
 Need to develop this using the less simple method.
