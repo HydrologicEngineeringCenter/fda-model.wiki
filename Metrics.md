@@ -14,7 +14,11 @@ Conditional non-exceedance probability is calculated for each of the standard re
 Long-term exceedance probability uses the mean annual exceedance probability and a defined number of years _N_ to describe the probability of the threshold being exceeded at least once in _N_ years: 1-(1-AEP)^N. 
 
 ## Project Performance with Levee
-Annual exceedance probability and conditional non-exceedance probability is calculated differently for an impact area scenario with a levee. For levees, annual exceedance probability is calculated as the sum of the products of the incremental exceedance probability and incremental failure probability. For default levees, the probability of failure is zero until the top of the levee at which point the probability of failure is 100%.
+Annual exceedance probability and conditional non-exceedance probability is calculated differently for an impact area scenario with a levee. 
+
+Annual exceedance probability is calculated as the sum of the products of the incremental exceedance probability and average failure probability for a small range of stages. For default levees, the probability of failure is zero until the top of the levee at which point the probability of failure is 100%.
+
+Conditional non-exceedance probability calculated similarly to annual exceedance probability. For a very small range of stages, the product of the incremental exceedance probability and failure probability at the average of the stages in the very small range. These products are summed from the bottom of the system response curve to the stage at which the probability of levee failure is 100%.
 
 ## Thresholds 
 A threshold is the value for which project performance is calculated. There are three threshold types: exterior stage, interior stage, and damage. The default threshold is the interior stage at which a user defined percent of the damage occurs at the user defined recurrence interval. The default threshold default values are 5% of the 1% AEP event.  
