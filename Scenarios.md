@@ -1,2 +1,4 @@
-A scenario consists of a list of simulations, one for each impact area, all of which have the same analysis year (tracked) and project condition (not tracked). The simulation is described [here.](https://github.com/HydrologicEngineeringCenter/fda-model/wiki/EAD-Simulation)
+A scenario consists of a list of impact area scenarios, one for each ImpactAreaSimulation. The ImpactAreaSimulation consists of a simulation, an impact area, a string name and an integer ID. All simulations have the same analysis year (tracked) and project condition (not tracked). The simulation is described [here.](https://github.com/HydrologicEngineeringCenter/fda-model/wiki/EAD-Simulation). 
 
+## Accessing Results
+A scenario has a compute method that returns a dictionary of Results objects where the integer key is the ImpactArea ID (the ImpactArea ID should be the same as the ImpactAreaSimulation ID). To learn about accessing results from a Results object, please see the Simulation Wiki page. 
