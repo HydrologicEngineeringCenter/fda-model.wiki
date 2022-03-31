@@ -5,3 +5,6 @@ The distribution of average annual equivalent damage is calculated for a user-de
 1. An EAD realization is sampled from the histogram of EADs for each analysis year. 
 2. EAD is interpolated for each year between the two analysis years and held constant through to the end of the period of analysis to produce a series of EAD. 
 3. The EAD series is then amortized to compute average annual equivalent damage. 
+
+## Accessing Results
+The AnnualizationCompute method returns a nested dictionary. The outer dictionary consists of an integer key which is an impact area ID and a value which is itself a dictionary of average annual equivalent damage results with a string key which is the damage category. 
