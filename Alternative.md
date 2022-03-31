@@ -7,4 +7,4 @@ The distribution of average annual equivalent damage is calculated for a user-de
 3. The EAD series is then amortized to compute average annual equivalent damage. 
 
 ## Accessing Results
-The AnnualizationCompute method returns a nested dictionary. The outer dictionary consists of an integer key which is an impact area ID and a value which is itself a dictionary of average annual equivalent damage results with a string key which is the damage category. 
+The AnnualizationCompute method returns a nested dictionary. The outer dictionary consists of an integer key which is an impact area ID and a value which is itself a dictionary of average annual equivalent damage results with a string key which is the damage category. Examples of accessing Alternative results can be viewed [here.](https://github.com/HydrologicEngineeringCenter/fda-model/blob/main/fda-model-test/unittests/AlternativeTest.cs) 
