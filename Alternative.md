@@ -1,4 +1,4 @@
-An alternative consists of a period of analysis and two impact area scenarios: one impact area scenario for each analysis year of a given project condition. The project condition is tracked by the user. The primary result at the alternative level is average annual equivalent damage. 
+An alternative consists of a period of analysis and a pair of scenarios: one scenario for each analysis year (tracked internally) of a given project condition (tracked by the user). The primary result at the alternative level is average annual equivalent damage. 
 
 ## Average Annual Equivalent Damage
 The distribution of average annual equivalent damage is calculated for a user-defined discount rate in the following steps for a user-defined number of iterations:
