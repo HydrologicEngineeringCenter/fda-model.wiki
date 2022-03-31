@@ -28,7 +28,7 @@ The stage damage relationship describes the damage for a given stage, and damage
 A simulation Compute returns a Results object. The results are stored in the PerformanceByThresholds and ExpectedAnnualDamageResults properties of the Results object. 
 
 ## ExpectedAnnualDamageResults
-Expected annual damage (EAD) results are stored in a dictionary of threadsafe inline histograms where the key is the (string) name of the damage category. There are two properties with which EAD results are obtained: MeanEAD and EADExceededWithProbabilityQ. Each require the string damage category name as an argument, EADExceededWithProbabilityQ also requires the exceedance probability. 
+Expected annual damage (EAD) results are stored in a dictionary of threadsafe inline histograms where the key is the (string) name of the damage category. There are two properties with which EAD results are obtained: MeanEAD and EADExceededWithProbabilityQ. Each require the string damage category name as an argument, EADExceededWithProbabilityQ also requires the exceedance probability. Examples of accessing expected annual damage results can be viewed [here.](https://github.com/HydrologicEngineeringCenter/fda-model/blob/main/fda-model-test/unittests/simulationShould.cs)
 
 ## PerformanceByThresholds 
 PerformanceByThresholds stores results in a dictionary of thresholds where the (integer) key is the threshold ID. The purpose of this object is to collect all thresholds in one object. 
@@ -38,4 +38,4 @@ A threshold stores results in a ProjectPerformanceResults object for a given sim
 
 ## ProjectPerformanceResults
 ProjectPerformanceResults stores results as a histogram of AEPs and a dictionary of threadsafe inline histograms where the key is a (double) standard non-exceedance probability. The standard non-exceedance probabilities are .9, .98, .99, .996, and .998. The primary AEP results can be obtained using the MeanAEP, MedianAEP and AssuranceOfAEP methods. The AssuranceOfAEP method requires the (double) exceedance probability as an argument. Conditional non-exceedance probability results are obtained from the ConditionalNonExceedanceProbability method which accepts one of the above listed standard non-exceedance probabilities as an argument. 
-
+Examples on accessing project performance results can be viewed [here.](https://github.com/HydrologicEngineeringCenter/fda-model/blob/main/fda-model-test/unittests/PerformanceTest.cs)
