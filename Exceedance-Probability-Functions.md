@@ -1,4 +1,4 @@
-An exceedance probability function is either a flow- or stage-exceexance probability function. There are two approaches: analytical or graphical. Analytical functions are defined by a distribution and describe flow-exceedance probability. Graphical functions can be either flow- or stage-exceedance probability. 
+An exceedance probability function is either a flow- or stage-exceedance probability function. There are two approaches: analytical or graphical. Analytical functions are defined by a distribution and describe flow-exceedance probability. Graphical functions can be either flow- or stage-exceedance probability. 
 
 
 ## Analytical 
